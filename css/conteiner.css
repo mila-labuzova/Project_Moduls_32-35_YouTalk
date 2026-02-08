@@ -1,0 +1,93 @@
+.conteiner {
+  display: flex;
+  flex-flow: column;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+/* IPhone 11 Pro Max */
+@media screen and (min-width: 414px) {
+  .conteiner {
+    gap: 56px;
+  }
+}
+
+/* IPad Mini */
+@media screen and (min-width: 768px) {
+  .conteiner {
+    gap: 23px;
+  }
+}
+
+/* IPad Pro 12,9" */
+@media screen and (min-width: 1024px) {
+  .conteiner {
+    flex-flow: row;
+    gap: 24px;
+  }
+}
+
+/* desktop */
+@media screen and (min-width: 1440px) {
+  .conteiner {
+    gap: 228px;
+    background-image: url(/images/svg/article/article_background.svg);
+    background-repeat: no-repeat;
+    background-position: right center;
+  }
+}
+
+.line {
+  display: none;
+  margin-bottom: 72px;
+  width: 100%;
+  height: 1px;
+  background: #dedede;
+}
+
+/* desktop */
+@media screen and (min-width: 1440px) {
+  .line {
+    display: block;
+  }
+}
+
+.bottom-page {
+  display: none;
+  margin-bottom: 116px;
+  background-image: url(/images/svg/article/article_background-mini.svg);
+  background-repeat: no-repeat;
+  background-position: right;
+}
+
+.bottom-page__block{
+  width: 348px;
+  height: 280px;
+}
+
+.bottom-page__block-title{
+  margin-bottom: 24px;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 117%;
+}
+
+.bottom-page__block-text{
+  margin-bottom: 32px;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 144%;
+}
+
+.bottom-page__block-btn {
+  width: 238px;
+  height: 60px;
+}
+
+/* desktop */
+@media screen and (min-width: 1440px) {
+  .bottom-page {
+    display: flex;
+    gap: 203px;
+  }
+}

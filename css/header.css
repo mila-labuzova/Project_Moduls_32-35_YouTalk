@@ -1,0 +1,130 @@
+.header {
+  padding-right: 16px;
+  padding-left: 16px;
+}
+
+/* IPhone 11 Pro Max */
+@media screen and (min-width: 414px) {
+  .header {
+    padding-right: 24px;
+    padding-left: 24px;
+  }
+}
+
+/* IPad Mini */
+@media screen and (min-width: 768px) {
+  .header {
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+}
+/* IPad Pro 12,9" */
+@media screen and (min-width: 1024px) {
+  .header {
+    padding-right: 32px;
+    padding-left: 32px;
+  }
+}
+
+/* desktop */
+@media screen and (min-width: 1440px) {
+  .header {
+    padding-right: 120px;
+    padding-left: 120px;
+  }
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 56px;
+  background-image: url(/images/svg/header/header_line.svg);
+  background-repeat: no-repeat;
+  background-position: bottom;
+}
+
+/* IPhone 11 Pro Max */
+@media screen and (min-width: 414px) {
+  .header {
+    height: 72px;
+  }
+}
+
+/* IPad Mini */
+@media screen and (min-width: 768px) {
+  .header {
+    height: 76px;
+  }
+}
+
+/* IPad Mini */
+@media screen and (min-width: 768px) {
+  .logo__image{
+    width: 51px;
+    height: 36px;
+  }
+}
+
+.nav-header {
+  display: none;
+}
+
+/* IPad Pro 12,9" */
+@media screen and (min-width: 1024px) {
+  .nav-header {
+    display: block;
+  }
+}
+
+.nav-header__list {
+  display: flex;
+  gap: 16px;
+  list-style: none;
+}
+
+/* desktop */
+@media screen and (min-width: 1440px) {
+  .nav-header__list {
+    gap: 30px;
+  }
+}
+
+.nav-header__link {
+  font-size: 14px;
+  line-height: 114%;
+  letter-spacing: 0.02em;
+  text-align: center;
+  color: #333;
+}
+
+.nav-header__item:first-child {
+  text-shadow: 0 4px 4px #bfbfbf;
+}
+
+.header__btn {
+  display: none;
+  width: 230px;
+  background: #e3f5f5;
+  color: #03b2a5;
+}
+
+/* IPad Pro 12,9" */
+@media screen and (min-width: 1024px) {
+  .header__btn {
+    display: block;
+  }
+}
+
+.header__btn-burger {
+  padding: 0;
+  height: 40px;
+  background-color: white;
+}
+
+/* IPad Pro 12,9" */
+@media screen and (min-width: 1024px) {
+  .header__btn-burger {
+    display: none;
+  }
+}

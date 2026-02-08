@@ -1,0 +1,44 @@
+.breadcrumbs {
+  display: flex;
+  margin: 24px 0;
+}
+
+/* IPhone 11 Pro Max */
+@media screen and (min-width: 414px) {
+  .breadcrumbs {
+    margin: 16px 0 32px 0;;
+  }
+}
+
+/* IPad Mini */
+@media screen and (min-width: 768px) {
+  .breadcrumbs {
+    margin-bottom: 40px;
+  }
+}
+
+/* desktop */
+@media screen and (min-width: 1440px) {
+  .breadcrumbs {
+    margin-bottom: 30px;
+  }
+}
+
+.breadcrumbs__link {
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-weight: 400;
+  font-size: 12px;
+  letter-spacing: 0.02em;
+  color: rgba(51, 51, 51, 0.7);
+}
+
+.breadcrumbs__link:not(:last-child)::after {
+  content: url(/images/svg/breadcrumbs/breadcrumbs_separator.svg);
+  width: 16px;
+  height: 16px;
+  padding: 0 8px 0 4px;
+}

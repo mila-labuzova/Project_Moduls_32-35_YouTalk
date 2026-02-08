@@ -1,0 +1,100 @@
+.content-article {
+  grid-column: span 6;
+  display: flex;
+  flex-flow: column;
+  position: relative;
+  background-color: #fff;;
+}
+
+/* IPad Mini */
+@media screen and (min-width: 768px) {
+  .content-article:not(:nth-child(-n+2)) {
+    grid-column: span 3;
+  }
+}
+
+/* IPad Pro 12,9" */
+@media screen and (min-width: 1024px) {
+  .content-article:nth-child(-n+2) {
+      grid-column: span 3;
+  }
+  .content-article:not(:nth-child(-n+2)) {
+      grid-column: span 2;
+  }
+}
+
+.content-article:nth-child(n+5) {
+  display: none;
+}
+
+/* IPad Mini */
+@media screen and (min-width: 768px) {
+  .content-article:nth-child(n+5) {
+    display: flex;
+  }
+}
+
+.content-article__image {
+  min-width: 288px;
+  min-height: 206px;
+  border-top-right-radius: 16px;
+  border-top-left-radius: 16px;
+}
+.content-article__category {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  position: absolute;
+  top: 0;
+  padding: 8px 0 0 8px;
+}
+
+.content-article__category__item{
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  width: fit-content;
+  border: 1px solid #c1c5cd;
+  border-radius: 24px;
+  padding: 6px 8px;
+  height: 32px;
+  background: rgba(255, 255, 255, 0.7);
+}
+
+.content-article__body {
+  display: flex;
+  flex-flow: column;
+  gap: 8px;
+  padding: 16px;
+  min-height: 216px;
+  border: 1px solid #dedede;
+  border-bottom-right-radius: 16px;
+  border-bottom-left-radius: 16px;
+}
+
+.content-article__title {
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 144%;
+}
+
+.content-article__author {
+  font-weight: 400;
+  font-size: 12px;
+  letter-spacing: 0.02em;
+  color: #494949;
+}
+
+.content-article__preview {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 143%;
+}
+
+.content-article__data {
+  margin-top: auto;
+  font-weight: 400;
+  font-size: 12px;
+  letter-spacing: 0.02em;
+  color: #868686;
+}

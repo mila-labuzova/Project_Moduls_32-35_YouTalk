@@ -1,0 +1,115 @@
+@media screen and (min-width: 1440px) {
+  .content {
+    background: linear-gradient(180deg, #eff5fb 0%, #fff 100%);
+    background-size: 100% 672px;
+    background-repeat: no-repeat;
+    background-position: 0 325px;
+  }
+}
+
+/* desktop */
+@media screen and (min-width: 1440px) {
+  .content__header {
+    text-shadow: 0 4px 4px #bfbfbf;
+  }
+}
+
+.content__filters {
+  margin: 24px 0;
+}
+
+/* IPhone 11 Pro Max */
+@media screen and (min-width: 414px) {
+  .content__filters {
+    margin: 24px 0 16px 0;;
+  }
+}
+
+/* IPad Mini */
+@media screen and (min-width: 768px) {
+  .content__filters {
+    margin: 32px 0 24px 0;
+  }
+}
+
+.content__filters__list {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 8px;
+  white-space: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+/* IPad Mini */
+@media screen and (min-width: 768px) {
+  .content__filters__list {
+    flex-wrap: wrap;
+  }
+}
+
+.content__filters__item {
+  display: flex;
+  align-items: center;
+  padding: 6px 8px;
+  height: 32px;
+  border: 1px solid #c1c5cd;
+  border-radius: 24px;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 143%;
+}
+
+.content__filters__link {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 4px;
+  align-items: center;
+}
+
+.content__filters__list li:nth-child(3) {
+  border: 2px solid #16c8bb;
+  background: #f9fdfd;
+}
+
+.section {
+  display: grid;
+  width: 100%;
+  grid-template-columns: repeat(6, 1fr);
+  grid-gap: 16px;
+}
+
+.content__more {
+  display: flex;
+  justify-content: center;
+  margin-top: 28px;
+  margin-bottom: 59px;
+}
+
+/* IPad Mini */
+@media screen and (min-width: 768px) {
+  .content__more {
+    margin-top: 33px;
+    margin-bottom: 55px;
+  }
+}
+
+/* IPad Pro 12,9" */
+@media screen and (min-width: 1024px) {
+  .content__more {
+    margin-top: 35px;
+    margin-bottom: 60px;
+  }
+}
+
+/* desktop */
+@media screen and (min-width: 1440px) {
+  .content__more {
+    margin-top: 56px;
+    margin-bottom: 96px;
+  }
+}
+
+.content__more-btn {
+  width: 182px;
+}

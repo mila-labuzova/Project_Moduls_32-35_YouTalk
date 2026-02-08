@@ -1,0 +1,305 @@
+.sidebar {
+  display: flex;
+  flex-flow: column;
+  gap: 24px;
+  margin-bottom: 60px;
+}
+
+/* IPad Mini */
+@media screen and (min-width: 768px) {
+  .sidebar {
+    flex-flow: row wrap;
+    gap: 16px;
+  }
+}
+
+/* IPad Pro 12,9" */
+@media screen and (min-width: 1024px) {
+  .sidebar {
+    flex-flow: column nowrap;
+    gap: 24px;
+  }
+}
+
+.sidebar__info {
+  display: flex;
+  flex-flow: column;
+  align-items: center;
+  gap: 24px;
+  padding: 24px;
+  border-radius: 16px;
+  background: #e6f0fd;
+}
+
+/* IPhone 11 Pro Max */
+@media screen and (min-width: 414px) {
+  .sidebar__info {
+    padding: 23px 32px 44px 32px;
+  }
+}
+
+/* IPad Mini */
+@media screen and (min-width: 768px) {
+  .sidebar__info {
+    padding: 24px 23px 23px 14px;
+    width: 356px;
+    height: 481px;
+    box-sizing: border-box;
+  }
+}
+
+/* IPad Pro 12,9" */
+@media screen and (min-width: 1024px) {
+  .sidebar__info {
+    padding: 24px 20px;
+    width: 222px;
+    height: 495px;
+  }
+}
+
+/* desktop */
+@media screen and (min-width: 1440px) {
+  .sidebar__info {
+    padding: 24px;
+    width: 282px;
+    height: 512px;
+  }
+}
+/* IPad Pro 12,9" */
+@media screen and (min-width: 1024px) {
+  .sidebar__info-img {
+    width: 181px;
+    height: 145px;
+  }
+}
+
+/* desktop */
+@media screen and (min-width: 1440px) {
+  .sidebar__info-img {
+    width: 257px;
+    height: 206px;
+  }
+}
+
+.sidebar__text-title {
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 133%;
+  margin-bottom: 8px;
+}
+
+.sidebar__text {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 143%;
+}
+
+.sidebar__info-btn {
+  width: 100%;
+}
+
+.sidebar__person {
+  position: relative;
+  display: flex;
+  flex-flow: column;
+  align-items: center;
+  gap: 16px;
+  padding: 24px 19px 36px 19px;
+  border: 1px solid #dedede;
+  border-radius: 16px;
+}
+
+/* IPhone 11 Pro Max */
+@media screen and (min-width: 414px) {
+  .sidebar__person {
+    padding-right: 62px;
+    padding-left: 62px;
+  }
+}
+
+/* IPad Mini */
+@media screen and (min-width: 768px) {
+  .sidebar__person {
+    padding-right: 52px;
+    padding-left: 52px;
+    width: 356px;
+    height: 481px;
+    box-sizing: border-box;
+  }
+}
+
+/* IPad Pro 12,9" */
+@media screen and (min-width: 1024px) {
+  .sidebar__person {
+    padding: 24px 24px 17px 24px;
+    width: 222px;
+    height: 530px;
+  }
+}
+
+/* desktop */
+@media screen and (min-width: 1440px) {
+  .sidebar__person {
+    padding: 24px 16px 36px 16px;
+    margin-bottom: 4px;
+    width: 282px;
+    height: 481px;
+  }
+}
+
+.sidebar__person-list {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  top: 16px;
+  left: 16px;
+}
+
+.sidebar__person-list-item {
+  padding: 0px 6px;
+  width: fit-content;
+  border-radius: 6px;
+  background: rgba(243, 244, 248, 0.7);
+  font-size: 12px;
+  letter-spacing: 0.02em;
+}
+
+.sidebar__person-name {
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 140%;
+  text-align: center;
+}
+
+.sidebar__person-prof {
+  font-weight: 600;
+}
+
+.sidebar__person-age {
+  margin-top: 4px;
+  font-weight: 500;
+  color: #a2a7b1;
+}
+
+.sidebar__person-work {
+  font-weight: 600;
+}
+
+.sidebar__person-text{
+  padding-bottom: 8px;
+  font-weight: 700;
+}
+
+.sidebar__line {
+  width: 250px;
+  height: 1px;
+  box-shadow: 0 1px 0 0 #dedede;
+  background: #fff;
+}
+
+/* IPad Pro 12,9" */
+@media screen and (min-width: 1024px) {
+  .sidebar__line {
+    width: 174px;
+  }
+}
+
+/* desktop */
+@media screen and (min-width: 1440px) {
+  .sidebar__line {
+    width: 250px;
+  }
+}
+
+.sidebar__present {
+  display: flex;
+  justify-content: center;
+}
+
+/* IPad Mini */
+@media screen and (min-width: 768px) {
+  .sidebar__present-img {
+    width: 356px;
+    height: 242px;
+  }
+}
+
+/* IPad Pro 12,9" */
+@media screen and (min-width: 1024px) {
+  .sidebar__present-img {
+    width: 222px;
+    height: 292px;
+  }
+}
+
+/* desktop */
+@media screen and (min-width: 1440px) {
+  .sidebar__present-img {
+    width: 282px;
+  }
+}
+
+.sidebar__buy {
+  /* position: relative; */
+  display: flex;
+  flex-flow: column;
+  gap: 16px;
+  padding: 16px;
+  border: 1px solid #dedede;
+  border-radius: 24px;
+
+  background-image: url(/images/svg/aside/sidebar__buy.svg);
+  background-repeat: no-repeat;
+  background-position: right bottom;
+}
+
+/* IPhone 11 Pro Max */
+@media screen and (min-width: 414px) {
+  .sidebar__buy {
+    padding: 24px;
+  }
+}
+
+/* IPad Mini */
+@media screen and (min-width: 768px) {
+  .sidebar__buy {
+    padding: 24px;
+    width: 356px;
+    box-sizing: border-box;
+  }
+}
+
+/* IPad Pro 12,9" */
+@media screen and (min-width: 1024px) {
+  .sidebar__buy {
+    width: 222px;
+    height: 308px;
+  }
+}
+
+/* desktop */
+@media screen and (min-width: 1440px) {
+  .sidebar__buy {
+    padding: 32px;
+    width: 282px;
+    height: 304px;
+  }
+}
+
+.sidebar__buy-text {
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 144%;
+  color: #2963a3;
+}
+
+.sidebar__text-price {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 133%;
+}
+
+.sidebar__buy-btn {
+  width: 108px;
+}

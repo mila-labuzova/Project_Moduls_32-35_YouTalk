@@ -1,0 +1,269 @@
+.article {
+  display: flex;
+  flex-flow: column;
+  gap: 16px;
+}
+
+/* IPhone 11 Pro Max */
+@media screen and (min-width: 414px) {
+  .article {
+    gap: 24px;
+  }
+}
+
+/* IPad Pro 12,9" */
+@media screen and (min-width: 1024px) {
+  .article {
+    margin-bottom: 51px;
+  }
+}
+
+/* desktop */
+@media screen and (min-width: 1440px) {
+  .article {
+    margin-bottom: 48px;
+  }
+}
+
+.article__info {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 143%;
+  color: #494949;
+}
+
+.article__info-item:not(:last-child)::after {
+  content: "·";
+  padding: 0 4px;
+}
+
+/* IPhone 11 Pro Max */
+@media screen and (min-width: 414px) {
+  .article__info-item:not(:last-child)::after {
+    padding: 0 8px;
+  }
+}
+
+.article__category {
+  color: #2963a3;
+}
+
+/* desktop */
+@media screen and (min-width: 1440px) {
+  .article__category {
+    display: none;
+  }
+}
+
+/* IPhone 11 Pro Max */
+@media screen and (min-width: 414px) {
+  .article__list__title {
+    margin-bottom: 16px;
+  }
+}
+
+.article__list__ul {
+  margin-left: 32px;
+}
+
+.article__list__item:not(:last-child) {
+  margin-bottom: 8px;
+}
+
+/* IPhone 11 Pro Max */
+@media screen and (min-width: 414px) {
+  .list__item-padding:not(:last-child) {
+    margin-bottom: 16px;
+  }
+}
+
+.article__list__item {
+  position: relative;
+}
+
+.article__list__item::before {
+  content: url(../images/svg/article/article_list-style.svg);
+  width: 8px; 
+  height: 8px;
+  position: absolute;
+  left: -24px;
+}
+
+.list__underline {
+  text-decoration: underline;
+}
+
+.article__list__item-none {
+  display: none;
+}
+
+@media screen and (min-width: 1440px) {
+  .article__list__item-none {
+    display: list-item;
+  }
+}
+
+.article__list__item-nostyle {
+  padding-left: 24px;
+}
+
+.article__list__item-nostyle:not(:last-child) {
+  margin-bottom: 4px;
+}
+
+.article__chapter>article__chapter__text:not(:last-child) {
+  margin-bottom: 8px;
+}
+
+/* IPhone 11 Pro Max */
+@media screen and (min-width: 414px) {
+  .article__chapter>article__chapter__text:not(:last-child) {
+    margin-bottom: 16px;
+  }
+}
+
+.article__quote{
+  position: relative;
+  padding: 16px;
+  border-radius: 16px;
+  background-color: #f3f7fe;
+}
+
+/* IPad Mini */
+@media screen and (min-width: 768px) {
+  .article__quote {
+    padding: 24px;
+  }
+}
+
+.article__quote__autor {
+  font-weight: 700;
+}
+
+.article__quote__text {
+  padding-top: 10px;
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.article__quote__img {
+  position: absolute;
+  width: 23px; 
+  height: 36px;
+  top: 16px;
+  left: 16px;
+}
+
+/* IPhone 11 Pro Max */
+@media screen and (min-width: 414px) {
+  .article__quote__img {
+    width: 31px;
+  }
+}
+
+/* IPad Mini */
+@media screen and (min-width: 768px) {
+  .article__quote__img {
+    width: 61px;
+    top: 24px;
+    left: 24px;
+  }
+}
+
+/* IPad Pro 12,9" */
+@media screen and (min-width: 1024px) {
+  .article__quote__img {
+    width: 59px;
+  }
+}
+
+/* desktop */
+@media screen and (min-width: 1440px) {
+  .article__quote__img {
+    width: 56px;
+  }
+}
+
+.article__figure-img {
+  width: 100%;
+}
+
+.article__figure-text {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 130%;
+  letter-spacing: 0.02em;
+  color: #868686;
+}
+
+.background__red {
+  display: flex;
+  align-items: center;
+  min-height: 168px;
+  background-image: url(/images/svg/article/article_background_red.svg);
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.article__text-foto {
+    display: flex;
+    flex-flow: column;
+    gap: 16px;
+}
+
+/* IPad Mini */
+@media screen and (min-width: 768px) {
+  .article__text-foto {
+    flex-flow: row;
+    gap: 16px;
+  }
+}
+
+/* IPad Pro 12,9" */
+@media screen and (min-width: 1024px) {
+  .article__text-foto {
+    gap: 24px;
+  }
+}
+
+.article__text__block {
+  padding: 16px;
+  border-radius: 16px;
+}
+
+/* IPad Mini */
+@media screen and (min-width: 768px) {
+  .article__text__block {
+    padding: 24px;
+  }
+}
+
+.block__background-fefaec {
+  background-color: #fefaec;
+}
+
+.block__background-fff3eb {
+  background-color: #fff3eb;
+}
+
+.block__background-e6f7f6 {
+  background-color: #e6f7f6;
+}
+
+.separator {
+  display: flex;
+  justify-content: center;
+}
+
+.article__category-bottom{
+  display: none;
+  color: #2963a3;
+}
+
+/* desktop */
+@media screen and (min-width: 1440px) {
+  .article__category-bottom{
+    display: flex;
+    flex-wrap: wrap;
+  }
+}
